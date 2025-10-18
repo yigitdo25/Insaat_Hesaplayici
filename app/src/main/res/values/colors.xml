@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="my_primary_color">#FF9800</color>
+    <color name="my_primary_variant">#FF9800</color>
+    <color name="my_secondary_color">#FF9800</color>
+    <color name="my_background_color">#FFFFFF</color>
+    <color name="logo_orange">#F28C28</color>
+    <color name="logo_gray">#333333</color>
+    <color name="my_text_color">#000000</color>
+
+
+</resources>

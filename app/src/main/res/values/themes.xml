@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Uygulama Teması -->
+    <style name="Theme.Insaat_Hesaplayici" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/my_primary_color</item>
+        <item name="colorPrimaryDark">@color/my_primary_variant</item>
+        <item name="colorAccent">@color/my_text_color</item>
+        <item name="android:windowBackground">@color/logo_orange</item>
+    </style>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@+id/HomeFragment">
+
+
+    <fragment
+        android:id="@+id/HomeFragment"
+        android:name="com.example.insaathesaplayici.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/SettingsFragment"
+        android:name="com.example.insaathesaplayici.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/HistoryFragment"
+        android:name="com.example.insaathesaplayici.HistoryFragment"
+        android:label="History" />
+
+    <fragment
+        android:id="@+id/UnitCostFragment"
+        android:name="com.example.insaathesaplayici.UnitCostFragment"
+        android:label="Unit Cost" />
+
+</navigation>
